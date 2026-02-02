@@ -1,0 +1,394 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\ProjectsVS\\ProjectErrors_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\IsoscelesTriangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:IsoscelesTriangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\Figure.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:Figure.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\Rhombus.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:Rhombus.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\Parallelogram.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:Parallelogram.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\Square.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:Square.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\Rectangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:Rectangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\Quadrilateral.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:Quadrilateral.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\EquilateralTriangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:EquilateralTriangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\RightTriangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:RightTriangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\Triangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:Triangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\Rhombus.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:Rhombus.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\Parallelogram.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:Parallelogram.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\Square.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:Square.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\Rectangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:Rectangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\Quadrilateral.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:Quadrilateral.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\EquilateralTriangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:EquilateralTriangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\IsoscelesTriangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:IsoscelesTriangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\RightTriangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:RightTriangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\Triangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:Triangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\GeometryErrors.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:GeometryErrors.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|E:\\ProjectsVS\\ProjectErrors_2\\Figure.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C710F731-584C-4303-8105-8BB51C41587C}|ProjectErrors_2.vcxproj|solutionrelative:Figure.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAywBgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-02T06:37:53.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Rhombus.cpp",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\Rhombus.cpp",
+              "RelativeDocumentMoniker": "Rhombus.cpp",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\Rhombus.cpp",
+              "RelativeToolTip": "Rhombus.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-02T06:37:36.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Parallelogram.cpp",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\Parallelogram.cpp",
+              "RelativeDocumentMoniker": "Parallelogram.cpp",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\Parallelogram.cpp",
+              "RelativeToolTip": "Parallelogram.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-02T06:37:20.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Square.cpp",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\Square.cpp",
+              "RelativeDocumentMoniker": "Square.cpp",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\Square.cpp",
+              "RelativeToolTip": "Square.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-02T06:37:07.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Rectangle.cpp",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\Rectangle.cpp",
+              "RelativeDocumentMoniker": "Rectangle.cpp",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\Rectangle.cpp",
+              "RelativeToolTip": "Rectangle.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-02T06:36:54.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Quadrilateral.cpp",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\Quadrilateral.cpp",
+              "RelativeDocumentMoniker": "Quadrilateral.cpp",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\Quadrilateral.cpp",
+              "RelativeToolTip": "Quadrilateral.cpp",
+              "ViewState": "AgIAABAAAAAAAAAAAAAywBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-02T06:36:40.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EquilateralTriangle.cpp",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\EquilateralTriangle.cpp",
+              "RelativeDocumentMoniker": "EquilateralTriangle.cpp",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\EquilateralTriangle.cpp",
+              "RelativeToolTip": "EquilateralTriangle.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-02T06:36:25.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IsoscelesTriangle.cpp",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\IsoscelesTriangle.cpp",
+              "RelativeDocumentMoniker": "IsoscelesTriangle.cpp",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\IsoscelesTriangle.cpp",
+              "RelativeToolTip": "IsoscelesTriangle.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-02T06:36:09.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RightTriangle.cpp",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\RightTriangle.cpp",
+              "RelativeDocumentMoniker": "RightTriangle.cpp",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\RightTriangle.cpp",
+              "RelativeToolTip": "RightTriangle.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-02T06:35:51.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Triangle.cpp",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\Triangle.cpp",
+              "RelativeDocumentMoniker": "Triangle.cpp",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\Triangle.cpp",
+              "RelativeToolTip": "Triangle.cpp",
+              "ViewState": "AgIAABAAAAAAAAAAAAAywBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-02T06:35:37.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Figure.cpp",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\Figure.cpp",
+              "RelativeDocumentMoniker": "Figure.cpp",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\Figure.cpp",
+              "RelativeToolTip": "Figure.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-02T06:35:19.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Rhombus.h",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\Rhombus.h",
+              "RelativeDocumentMoniker": "Rhombus.h",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\Rhombus.h",
+              "RelativeToolTip": "Rhombus.h",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAywAsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-02T06:34:54.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Parallelogram.h",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\Parallelogram.h",
+              "RelativeDocumentMoniker": "Parallelogram.h",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\Parallelogram.h",
+              "RelativeToolTip": "Parallelogram.h",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAywAsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-02T06:34:39.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Square.h",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\Square.h",
+              "RelativeDocumentMoniker": "Square.h",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\Square.h",
+              "RelativeToolTip": "Square.h",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAywAsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-02T06:34:24.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Rectangle.h",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\Rectangle.h",
+              "RelativeDocumentMoniker": "Rectangle.h",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\Rectangle.h",
+              "RelativeToolTip": "Rectangle.h",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAywAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-02T06:34:06.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Quadrilateral.h",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\Quadrilateral.h",
+              "RelativeDocumentMoniker": "Quadrilateral.h",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\Quadrilateral.h",
+              "RelativeToolTip": "Quadrilateral.h",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAywBYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-02T06:33:51.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EquilateralTriangle.h",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\EquilateralTriangle.h",
+              "RelativeDocumentMoniker": "EquilateralTriangle.h",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\EquilateralTriangle.h",
+              "RelativeToolTip": "EquilateralTriangle.h",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAywAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-02T06:33:33.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IsoscelesTriangle.h",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\IsoscelesTriangle.h",
+              "RelativeDocumentMoniker": "IsoscelesTriangle.h",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\IsoscelesTriangle.h",
+              "RelativeToolTip": "IsoscelesTriangle.h",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAywAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-02T06:33:16.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RightTriangle.h",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\RightTriangle.h",
+              "RelativeDocumentMoniker": "RightTriangle.h",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\RightTriangle.h",
+              "RelativeToolTip": "RightTriangle.h",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAywAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-02T06:32:58.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Triangle.h",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\Triangle.h",
+              "RelativeDocumentMoniker": "Triangle.h",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\Triangle.h",
+              "RelativeToolTip": "Triangle.h",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAywBYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-02T06:32:43.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GeometryErrors.h",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\GeometryErrors.h",
+              "RelativeDocumentMoniker": "GeometryErrors.h",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\GeometryErrors.h",
+              "RelativeToolTip": "GeometryErrors.h",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAywAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-02T06:32:22.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Figure.h",
+              "DocumentMoniker": "E:\\ProjectsVS\\ProjectErrors_2\\Figure.h",
+              "RelativeDocumentMoniker": "Figure.h",
+              "ToolTip": "E:\\ProjectsVS\\ProjectErrors_2\\Figure.h",
+              "RelativeToolTip": "Figure.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAywA0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-02T06:32:03.522Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
